@@ -120,6 +120,16 @@ h2 { font: 400 1.625rem/1.2 var(--serif); letter-spacing: -.012em; margin: 0; }
 .button.primary:hover { background: var(--accent-strong); border-color: var(--accent-strong); color: var(--on-accent); }
 .button .tag { margin-left: 0; }
 
+/* Notice under the name (profile.notice), e.g. a hiring call */
+.notice {
+  display: flex; align-items: center; gap: 14px 24px; max-width: 44em; margin-top: 24px; padding: 16px 18px 16px 20px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px;
+}
+.notice > div { flex: 1; min-width: 0; }
+.notice h2 { font: 600 1.0625rem/1.35 var(--sans); letter-spacing: -.006em; text-wrap: balance; }
+.notice p { margin-top: 4px; color: var(--ink-2); font-size: .9375rem; text-wrap: pretty; }
+.notice .button { flex: none; }
+
 /* Home bands: heading in the rail, content beside it */
 .band { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: var(--gap); padding: 36px 0 40px; border-top: 1px solid var(--line); }
 .band-head h2 { position: sticky; top: calc(var(--header) + 24px); }
@@ -226,8 +236,10 @@ h2 { font: 400 1.625rem/1.2 var(--serif); letter-spacing: -.012em; margin: 0; }
   .hero .role { grid-row: 2; margin-top: 10px; }
   .hero .role .dot { display: none; }
   .hero .role span { display: block; }
-  .hero .lead, .hero .sub, .hero .actions { grid-column: 1 / -1; }
+  .hero .lead, .hero .sub, .hero .actions, .hero .notice { grid-column: 1 / -1; }
   .hero .portrait { grid-row: 1 / 3; align-self: start; }
+  .notice { flex-direction: column; align-items: stretch; padding: 16px; }
+  .notice .button { justify-content: center; }
   .band, .with-rail { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .band { padding: 28px 0 30px; }
   .band-head h2, .rail { position: static; }

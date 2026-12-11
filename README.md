@@ -4,7 +4,7 @@ A small, static academic website, hosted on GitHub Pages. No framework, package 
 
 ## Update content
 
-- `content/profile.json`: affiliation, contact details, CV link, and the homepage introduction. `bio` is the opening sentence, `questions` continues it, and `background` is the smaller paragraph beneath; delete either of the last two to drop it. In these two fields, `[a phrase](paper-slug)` links the phrase to that paper in the research list and `*Journal Name*` sets a name in italics.
+- `content/profile.json`: affiliation, contact details, CV link, and the homepage introduction. `bio` is the opening sentence, `questions` continues it, and `background` is the smaller paragraph beneath; delete either of the last two to drop it. In these two fields, `[a phrase](paper-slug)` links the phrase to that paper in the research list and `*Journal Name*` sets a name in italics. `notice` is the highlighted box under the name on the homepage (currently the predoc hiring call): `title`, `text`, the `link` its button opens, the button `label`, and optional `context` that screen readers hear after the label. Delete the whole `notice` block once the posting closes.
 - `content/papers.json`: research titles, coauthors, dates, publication status, links, and optional abstracts. Set `recent: true` on the three papers to show under “Recent papers” on the homepage, and `selected: true` on the publications to show under “Selected publications”.
 - `content/work-in-progress.json`: work without a current standalone paper page.
 - `files/`: original paper PDFs and CV, served directly by GitHub Pages.

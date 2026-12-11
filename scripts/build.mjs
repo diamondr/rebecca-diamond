@@ -141,6 +141,7 @@ await cp(path.join(root, 'files'), path.join(output, 'files'), { recursive: true
 const icons = {
   mail: '<svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M2.5 5h15v10h-15zM2.5 5.5l7.5 6 7.5-6"/></svg>',
   download: '<svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M10 3v10m0 0 4-4m-4 4-4-4M3.5 16.5h13"/></svg>',
+  arrow: '<svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5"/></svg>',
 };
 
 await save('index.html', page({
@@ -155,6 +156,13 @@ await save('index.html', page({
   <div>
     <h1 id="name">${esc(profile.name)}</h1>
     <p class="role"><span>${esc(profile.title)}</span> <span class="dot" aria-hidden="true">·</span> <span>${esc(profile.institution)}</span></p>
+    ${profile.notice ? `<aside class="notice" aria-labelledby="notice-title">
+      <div>
+        <h2 id="notice-title">${esc(profile.notice.title)}</h2>
+        <p>${esc(profile.notice.text)}</p>
+      </div>
+      <a class="button primary" href="${esc(profile.notice.link)}">${esc(profile.notice.label)}${profile.notice.context ? `<span class="sr-only"> ${esc(profile.notice.context)}</span>` : ''}${icons.arrow}</a>
+    </aside>` : ''}
     <p class="lead">${esc(profile.bio)}${profile.questions ? ' ' + rich(profile.questions, './') : ''}</p>
     ${profile.background ? `<p class="sub">${rich(profile.background, './')}</p>` : ''}
     <ul class="actions" id="contact">

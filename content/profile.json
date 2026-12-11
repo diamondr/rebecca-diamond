@@ -10,5 +10,12 @@
   "bio": "My research examines housing, cities, and labor markets, with a focus on economic inequality.",
   "questions": "I study questions such as [who gains and who loses from rent control](rent-control), [where the standard of living is highest](geography-of-consumption) across U.S. cities, and [whether distressed neighborhoods can become places of opportunity](hope-vi).",
   "background": "I am a Research Associate at the National Bureau of Economic Research. Before joining Harvard in 2025, I was on the faculty of Stanford Graduate School of Business.",
+  "notice": {
+    "title": "Hiring predoctoral fellows for summer 2027",
+    "text": "I am hiring full-time predoctoral fellows to work with large administrative datasets on housing, urban, and labor economics. Applications are due January 31, 2027.",
+    "link": "https://academicpositions.harvard.edu/postings/17169",
+    "label": "Apply",
+    "context": "for the predoctoral fellowship"
+  },
   "conference": "https://diamondr.github.io/cities-housing-society-2026/"
 }

@@ -53,6 +53,15 @@ for (const [file,html] of documents) {
 }
 assert.match(home, /aria-current="page">Rebecca Diamond</, 'Home marks itself as the current page');
 assert.match(research, /aria-current="page">Research</, 'Research marks itself as the current page');
+// A notice in profile.json (e.g. a hiring call) appears above the introduction, with its link.
+const profile = JSON.parse(await readFile(path.join(root,'content/profile.json'),'utf8'));
+if (profile.notice) {
+  const notice = home.match(/<aside class="notice" aria-labelledby="notice-title">[\s\S]*?<\/aside>/)?.[0];
+  assert.ok(notice && home.indexOf(notice) < home.indexOf('<p class="lead">'), 'The notice sits above the introduction');
+  assert.match(profile.notice.link, /^https:\/\//, 'The notice links to an https page');
+  assert.ok(notice.includes(`href="${profile.notice.link.replaceAll('&','&amp;')}"`), 'The notice button opens its link');
+  assert.ok(notice.includes(`>${profile.notice.label}<`), 'The notice button shows its label');
+}
 assert.equal((research.match(/<article class="paper"/g)||[]).length, 24, 'Research lists every paper and project');
 const papers = JSON.parse(await readFile(path.join(root,'content/papers.json'),'utf8'));
 assert.equal(papers.length,21,'All existing papers are retained');
