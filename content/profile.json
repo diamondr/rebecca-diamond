@@ -5,7 +5,10 @@
   "department": "Department of Economics",
   "email": "rdiamond@fas.harvard.edu",
   "office": "Littauer Center 233",
+  "address": "Cambridge, MA 02138",
   "cv": "files/rebecca-diamond-cv.pdf",
   "bio": "My research examines housing, cities, and labor markets, with a focus on economic inequality.",
+  "questions": "I study questions such as [who gains and who loses from rent control](rent-control), [where the standard of living is highest](geography-of-consumption) across U.S. cities, and [whether distressed neighborhoods can become places of opportunity](hope-vi).",
+  "background": "I am a Research Associate at the National Bureau of Economic Research and an Associate Editor of *Econometrica* and *AEJ: Applied Economics*. Before joining Harvard in 2025, I was on the faculty of Stanford Graduate School of Business.",
   "conference": "https://diamondr.github.io/cities-housing-society-2026/"
 }

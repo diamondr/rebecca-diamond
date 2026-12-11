@@ -287,6 +287,7 @@
     "pdf": "files/gig-economy-earnings-gap.pdf",
     "abstract": "",
     "recent": false,
+    "selected": true,
     "directPdf": true
   },
   {
@@ -310,6 +311,7 @@
     "pdf": "files/food-deserts.pdf",
     "abstract": "",
     "recent": false,
+    "selected": true,
     "directPdf": true
   },
   {
@@ -331,6 +333,7 @@
     "pdf": "files/rent-control.pdf",
     "abstract": "",
     "recent": false,
+    "selected": true,
     "directPdf": true
   },
   {
@@ -350,6 +353,7 @@
     "pdf": "files/affordable-housing.pdf",
     "abstract": "",
     "recent": false,
+    "selected": true,
     "directPdf": true
   },
   {
@@ -424,6 +428,7 @@
     "pdf": "files/location-choices.pdf",
     "abstract": "",
     "recent": false,
+    "selected": true,
     "directPdf": true
   },
   {
